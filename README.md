@@ -1,36 +1,51 @@
 <!--<h1 align="center">📖 AI-based Learning System</h1>-->
 
 <div align="center">
-  <img src="https://drive.google.com/uc?id=1TUhCCU4DN61Bu4cDXiWBKWxAxs4CuMuP" width=20%>
+  <img src="https://drive.google.com/uc?id=17cF6W6qgLjNlBEVly65aOoydrraCu1j9" width=30%>
   <h3><b><i>eXplainable & eXchangeable AI</i></b></h3>
+  <h3>📖 생성형 AI</b>를 활용한 <b>영어 학습 플랫폼</h3>
+  <hr>
+  <h3>🎬 <a
+            href="https://drive.google.com/file/d/1C-0x4G4xamBoWlt3IFioBU2HHBEQ67as/preview"
+            target="_blank"
+            rel="noopener noreferrer"
+        >Demo Video</a>
+  </h3>
   <h4>🌐 This is the <code>Korean</code> version of the README. | <a href="README.en.md">English version</a></h4>
 </div>
-
-## 📌 Summary
-
-<pre><code><b>생성형 AI</b>를 활용한 <b>영어 학습 플랫폼</b> — <b>학생·교사·관리자 모드</b> 지원</code></pre>
 
 <br>
 
 ## 💡 Key Features
 
-> ✅ **AI-Generated Learning Content**  
->  - Students receive personalized reading materials dynamically generated based on keywords and individual reading levels.
+> ✅ **생성형 AI 기반 영어 학습 콘텐츠 생성**
+>
+> - 학생의 관심 키워드와 개별 독해 수준을 바탕으로 맞춤형 영어 읽기 자료를 동적으로 생성
 
-> ✅ **Level-aware Learning**  
->  - Student reading levels are automatically inferred and can be manually adjusted by teachers for personalized guidance.
+> ✅ **학습 수준별 맞춤형 학습 지원**
+>
+> - 학생의 독해 수준 자동 추정 및 교사의 수동 조정을 통한 학생별 맞춤형 학습 지원
 
-> ✅ **Interactive Learning Activities**  
->  - Students can highlight text, submit feedback, and answer questions — all of which are tracked to analyze learning patterns.
+> ✅ **학습 활동 및 피드백 수집**
+>
+> - 텍스트 하이라이트 및 이해도 확인을 위한 문제 풀이 등 학생 참여형 학습 활동 제공
+> - 키워드와 학습 난이도를 바탕으로 생성된 읽기 자료의 난이도, 흥미도 등에 대한 학생 피드백 수집
+> - 읽기 자료 생성 이력, 문제 풀이 결과, 텍스트 하이라이트 등 학생별 학습 과정 및 결과 데이터 기록
 
-> ✅ **Learning Dashboard**  
->  - Both teachers and students can monitor learning progress. Teachers can adjust student levels and assign keywords for targeted content generation.
+> ✅ **학습 현황 대시보드 제공**
+>
+> - 학생별 학습 이력 및 문제 풀이 결과 조회
+> - 교사 및 학생 대상 학습 진행 상황과 학습 데이터 시각화 및 모니터링 기능 제공
+> - 교사의 학생별 학습 현황과 피드백 확인을 통한 수업 및 학습 자료 구성 지원
 
-> ✅ **Role-based Access Control**  
->  - Role-specific API access for students, teachers, and admins is enforced using JWT (JSON Web Token) authentication.
+> ✅ **역할 기반 접근 제어 (RBAC)**
+>
+> - JWT(JSON Web Token) 기반 인증 및 학생, 교사, 관리자별 API 접근 권한 관리
 
-> ✅ **NTIS National Research Project** (ID: 2340039404)  
->  - _“Developing a Teacher Supporting AI System and Evaluating Its Effectiveness Focusing on 2xAI (eXplainable & eXchangeable) Functionality”_  
+> ✅ **NTIS 국가연구개발사업**
+>
+> - 과제번호: `2340039404`
+> - *「2xAI(eXplainable & eXchangeable) 기능 중심의 교사지원 AI 시스템 개발 및 효과성 평가」*
 
 <br>
 
